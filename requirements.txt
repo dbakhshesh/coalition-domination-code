@@ -1,0 +1,2 @@
+networkx==3.7
+# Python 3.12; no other dependencies

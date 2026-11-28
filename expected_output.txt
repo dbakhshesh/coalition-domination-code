@@ -1,0 +1,92 @@
+== 1. all graphs with <=7 vertices (Appendix A table)
+max n 7 graphs with gamma>=2 (up to iso): 1043 {1: 0, 2: 1, 3: 2, 4: 7, 5: 23, 6: 122, 7: 888}
+cd != gamma: 0
+cd not realised in a C-partition: 72
+cd not realised in a minimum-order maximal partition: 298
+cd not realised in ANY maximal c-partition: 0
+time 3.357128143310547
+== 2. trees of order 4..10: cd = gamma, realisation in C-partition
+4 trees gamma>=2: 1 cd!=gamma: 0 not realised in C-partition: 0 gammas of exceptions: [] time 0.0
+5 trees gamma>=2: 2 cd!=gamma: 0 not realised in C-partition: 0 gammas of exceptions: [] time 0.0
+6 trees gamma>=2: 5 cd!=gamma: 0 not realised in C-partition: 0 gammas of exceptions: [] time 0.0
+7 trees gamma>=2: 10 cd!=gamma: 0 not realised in C-partition: 1 gammas of exceptions: [3] time 0.0
+    ([(0, 3), (0, 5), (1, 0), (1, 2), (3, 4), (5, 6)], 3, 5, 3)
+8 trees gamma>=2: 22 cd!=gamma: 0 not realised in C-partition: 1 gammas of exceptions: [3] time 0.1
+    ([(0, 4), (0, 6), (1, 0), (1, 2), (1, 3), (4, 5), (6, 7)], 3, 5, 3)
+9 trees gamma>=2: 46 cd!=gamma: 0 not realised in C-partition: 4 gammas of exceptions: [3, 4] time 1.5
+    ([(0, 5), (0, 7), (1, 0), (1, 2), (1, 4), (2, 3), (5, 6), (7, 8)], 4, 5, 4)
+    ([(0, 5), (0, 7), (1, 0), (1, 2), (1, 3), (1, 4), (5, 6), (7, 8)], 3, 5, 3)
+    ([(0, 4), (0, 7), (1, 0), (1, 2), (1, 3), (4, 5), (4, 6), (7, 8)], 3, 5, 3)
+    ([(0, 3), (0, 5), (0, 7), (1, 0), (1, 2), (3, 4), (5, 6), (7, 8)], 4, 6, 4)
+10 trees gamma>=2: 105 cd!=gamma: 0 not realised in C-partition: 9 gammas of exceptions: [3, 4] time 18.9
+    ([(0, 6), (0, 9), (1, 0), (1, 2), (1, 4), (2, 3), (4, 5), (6, 7), (7, 8)], 4, 5, 4)
+    ([(0, 6), (0, 9), (1, 0), (1, 2), (1, 4), (2, 3), (4, 5), (6, 7), (6, 8)], 4, 5, 4)
+    ([(0, 6), (0, 8), (1, 0), (1, 2), (1, 4), (1, 5), (2, 3), (6, 7), (8, 9)], 4, 5, 4)
+    ([(0, 5), (0, 8), (1, 0), (1, 2), (1, 4), (2, 3), (5, 6), (5, 7), (8, 9)], 4, 5, 4)
+    ([(0, 4), (0, 6), (0, 8), (1, 0), (1, 2), (2, 3), (4, 5), (6, 7), (8, 9)], 4, 6, 4)
+    ([(0, 6), (0, 8), (1, 0), (1, 2), (1, 3), (1, 4), (1, 5), (6, 7), (8, 9)], 3, 5, 3)
+    ([(0, 5), (0, 8), (1, 0), (1, 2), (1, 3), (1, 4), (5, 6), (5, 7), (8, 9)], 3, 5, 3)
+    ([(0, 4), (0, 7), (1, 0), (1, 2), (1, 3), (4, 5), (4, 6), (7, 8), (7, 9)], 3, 5, 3)
+    ([(0, 4), (0, 6), (0, 8), (1, 0), (1, 2), (1, 3), (4, 5), (6, 7), (8, 9)], 4, 6, 4)
+== 3. Problem 4.3 on all trees of order <= 10
+4 1 no maximal realising partition: 0 0.0
+5 2 no maximal realising partition: 0 0.0
+6 5 no maximal realising partition: 0 0.0
+7 10 no maximal realising partition: 0 0.0
+8 22 no maximal realising partition: 0 0.1
+9 46 no maximal realising partition: 0 1.6
+10 105 no maximal realising partition: 0 21.2
+== 4. Theorem 3.2 construction, all trees of order 4..13
+4 {'trees': 1, 'cases': 2, 'extra': 0}
+5 {'trees': 3, 'cases': 6, 'extra': 0}
+6 {'trees': 8, 'cases': 17, 'extra': 0}
+7 {'trees': 18, 'cases': 48, 'extra': 2}
+8 {'trees': 40, 'cases': 118, 'extra': 4}
+9 {'trees': 86, 'cases': 290, 'extra': 12}
+10 {'trees': 191, 'cases': 760, 'extra': 37}
+11 {'trees': 425, 'cases': 1931, 'extra': 99}
+12 {'trees': 975, 'cases': 5083, 'extra': 280}
+13 {'trees': 2275, 'cases': 13577, 'extra': 789}
+== 5. cycle construction, n = 6..24 (26 needs more memory)
+6 6
+7 42
+8 24
+9 9
+10 100
+11 44
+12 12
+13 195
+14 70
+15 15
+16 336
+17 102
+18 18
+19 532
+20 140
+21 21
+22 792
+23 184
+24 24
+== 6. four-block construction on graphs of order <=7
+835 93
+[[(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)], [(0, 1), (0, 4), (0, 5), (1, 2), (2, 3), (3, 4), (3, 5)], [(0, 1), (0, 4), (0, 5), (1, 2), (1, 5), (2, 3), (2, 5), (3, 4)], [(0, 1), (0, 2), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (3, 4), (4, 5)], [(0, 1), (0, 4), (0, 5), (1, 2), (2, 3), (2, 5), (3, 4), (3, 5), (4, 5)]]
+== 7. tree types A,B,C and spiders
+A [(1, 1, 2, 4, 2, True), (1, 2, 2, 4, 2, True), (1, 3, 2, 4, 2, True), (1, 4, 2, 4, 2, True), (2, 2, 2, 4, 2, True), (2, 3, 2, 4, 2, True), (2, 4, 2, 4, 2, True), (3, 3, 2, 4, 2, True), (3, 4, 2, 4, 2, True), (4, 4, 2, 4, 2, True)]
+B [(1, 1, 2, 4, 2, True), (1, 2, 2, 4, 2, True), (1, 3, 2, 4, 2, True), (1, 4, 2, 4, 2, True), (2, 2, 2, 4, 2, True), (2, 3, 2, 4, 2, True), (2, 4, 2, 4, 2, True), (3, 3, 2, 4, 2, True), (3, 4, 2, 4, 2, True)]
+C [(1, 1, 2, 5, 2, True), (1, 2, 2, 5, 2, True), (1, 3, 2, 5, 2, True), (2, 2, 2, 5, 2, True), (2, 3, 2, 5, 2, True), (3, 3, 2, 5, 2, True)]
+spider 3 {'n': 7, 'gamma': 3, 'cd': 3, 'C': 5, 'real_in_Cmax': False}
+spider 4 {'n': 9, 'gamma': 4, 'cd': 4, 'C': 6, 'real_in_Cmax': False}
+spider 5 {'n': 11, 'gamma': 5, 'cd': 5, 'C': 7, 'real_in_Cmax': False}
+spider3 realised in some maximal: True c= 4
+K1,2 None
+K1,3 None
+K1,4 None
+K2,2 {'gamma': 2, 'cd': 2, 'C': 4}
+K2,3 {'gamma': 2, 'cd': 2, 'C': 5}
+K3,3 {'gamma': 2, 'cd': 2, 'C': 6}
+K2,4 {'gamma': 2, 'cd': 2, 'C': 6}
+smallest graph with cd not realised in min-order maximal partition: (4, 1, [(2, 3)], 3, 3, 3, 2, True)
+== 8. random graphs, Problem 4.3 (orders 8, 9, 10)
+8 graphs 300 gamma>=3: 241 cd!=gamma: 0 no maximal realising: 0 1.8
+9 graphs 300 gamma>=3: 253 cd!=gamma: 0 no maximal realising: 0 10.3
+10 graphs 60 gamma>=3: 53 cd!=gamma: 0 no maximal realising: 0 13.1
